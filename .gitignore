@@ -14,6 +14,7 @@ outputs/
 *.tgz
 *.zip
 *.mp4
+*.log
 
 .vscode/
 .idea/
