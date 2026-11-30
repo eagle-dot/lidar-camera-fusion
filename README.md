@@ -16,6 +16,10 @@ The following demonstrations showcase the implemented perception, tracking, and 
 
 All demonstration videos are available in the [v1.0.0 release](https://github.com/eagle-dot/lidar-camera-fusion/releases/tag/v1.0.0).
 
+## Visual Showcase
+
+![LiDAR-Camera Fusion Showcase](media/video_comparison.jpg)
+
 ## Architecture
 
 ```mermaid
@@ -78,6 +82,35 @@ python -m examples.evaluate_multicamera --dataset "$NUSCENES_ROOT" --scene 0 --c
 
 `datasets/` reads nuScenes metadata and sensor files; `fusion/` handles transforms, projection and association; `perception/` implements geometric detection; `tracking/` implements the Kalman tracker; `evaluation/` defines metrics; `visualization/` renders overlays; `examples/` contains runnable experiments; `tests/` contains synthetic checks.
 
-## Data and licensing
 
-nuScenes is distributed separately by its provider: https://www.nuscenes.org/. Obtain the data under its applicable terms. Dataset files and generated dataset imagery are not included in this documentation package. Source-code licensing must be approved by the rights holder before public release.
+## Data and Licensing
+
+### Project Purpose
+
+This project is an independent research and educational initiative intended to share engineering knowledge, demonstrate LiDAR-camera fusion techniques, and contribute to the open-source community.
+
+### Source Code
+
+The original source code is released under the MIT License and is freely available for use, modification, and distribution.
+
+See [LICENSE](LICENSE) for details.
+
+### Dataset and Demonstration Media
+
+This project uses the nuScenes dataset, which is distributed separately by its provider:
+
+https://www.nuscenes.org/
+
+Users must obtain the dataset directly from its provider and comply with its applicable terms of use.
+
+Demonstration images, videos, and visualizations derived from nuScenes remain subject to the applicable dataset terms and the [CC BY-NC-SA 4.0 License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+The MIT License does not extend to nuScenes data or dataset-derived media. The original dataset is not distributed with this repository.
+
+### Acknowledgments
+
+Special thanks to the nuScenes team and Motional for making this valuable dataset available to the research community.
+
+**Reference:**
+
+Caesar et al., "nuScenes: A Multimodal Dataset for Autonomous Driving," IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2020.
