@@ -2,6 +2,20 @@
 
 A Python research framework for traditional LiDAR perception, camera projection, world-coordinate tracking and asynchronous object-level fusion. Validated on nuScenes v1.0-mini on NVIDIA Jetson Orin Nano. Camera observations are **annotation-derived oracles**, not independent image detections. This is a research baseline, not a production safety system.
 
+
+## Video Demonstrations
+
+The following demonstrations showcase the implemented perception, tracking, and multi-sensor fusion capabilities using nuScenes data on NVIDIA Jetson Orin Nano.
+
+| Demonstration | Engineering capabilities | Video |
+|---|---|---|
+| Multi-camera fusion | Six-camera integration, 3D projection, object association | [Download MP4](https://github.com/eagle-dot/lidar-camera-fusion/releases/download/v1.0.0/01_multi_camera_fusion.mp4) |
+| LiDAR 3D detection | Ground segmentation, DBSCAN, PCA bounding boxes | [Download MP4](https://github.com/eagle-dot/lidar-camera-fusion/releases/download/v1.0.0/02_lidar_3d_detection.mp4) |
+| Object-level fusion | Camera-LiDAR association, IoU, Hungarian algorithm | [Download MP4](https://github.com/eagle-dot/lidar-camera-fusion/releases/download/v1.0.0/03_object_level_fusion.mp4) |
+| Vehicle tracking | Kalman filtering, persistent object IDs, velocity estimation | [Download MP4](https://github.com/eagle-dot/lidar-camera-fusion/releases/download/v1.0.0/04_vehicle_tracking.mp4) |
+
+All demonstration videos are available in the [v1.0.0 release](https://github.com/eagle-dot/lidar-camera-fusion/releases/tag/v1.0.0).
+
 ## Architecture
 
 ```mermaid
